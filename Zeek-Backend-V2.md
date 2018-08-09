@@ -26,6 +26,7 @@
  - [Prometheus](https://prometheus.io/) and [Grafana](https://grafana.com/)
  - Jenkins
  - Kubernetes
+ - [Swagger Tools](https://swagger.io/tools/open-source/)
 
 ## Concepts
 ### CQRS
@@ -77,6 +78,8 @@
  - TDD is recommended. However, to save development time, we can just test exported functionality of the different modules.
  - Integration tests and e2e should be implemented by the developers with the aid of QA.
  - QA team should have a dedicated environment where they are able to run integration and e2e tests, without disturbing others or risking production stability.
+### API Governance/Contracts
+ - We can leverage Swagger Tools to design our API. It handles schema validation, authentication, as well as client side mocking, if necessary.
 ### Delivery/Deployment
  - All services will be containerized.
  - All merges to master should be tagged according to [SemVer](https://semver.org/).
