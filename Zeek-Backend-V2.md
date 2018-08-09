@@ -84,7 +84,9 @@
  - It is also recommended that _staging_ should reflect the code in the `master` branch, and a separate _test_ environment would be used by the different dev teams to test their code.
  - Having said that, even code pushed to the _test_ environment should go through the pipelines.
  - Instances and containers should be managed using Kubernetes (either EKS, GCS).
-
+### Runbooks
+ - It's very likely that a third-party will be in charge of monitoring our system when we move to AWS (like xGlobe had their on-call team).
+ - It's very important that we have a runbook associated with each service so that they will be able to remedy common issues (should such arise) without our intervention.
 ## Basic app structure
 ![](https://i.imgur.com/8P0DXeO.png)
 
