@@ -45,6 +45,7 @@
  - For years, MongoDB suffered from inferior performance to Couchbase.
  - However, in the past couple of years, due to increased market share, Mongo has rewritten almost all of the DB, and now it's performance is greater that CouchBase. Mongo's aggregation pipeline is far superior to CouchBase's N1QL. It's more understandable, has support for sharding results, and supports many features that N1QL is yet to support. Mongo also offers MapReduce, the same as Couch's views.
  - Our main pain point with Couchbase is that there is a lacking community support. Most of our questions go unanswered. This is not the case with Mongo, where the community is vibrant and every question will have many answers in a short period of time.
+ - Should we still need ElasticSearch (Mongo supports dynamic queries), we can use Monstache to connect Mongo to ES.
 ### API Gateway
  - Clients will no longer communicate directly with the backend services.
  - An API gateway will be used to forward requests onto the services.
