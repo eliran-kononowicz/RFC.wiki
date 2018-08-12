@@ -97,3 +97,17 @@
 
 ## Notable NPM Packages
  - [servicebus](https://github.com/mateodelnorte/servicebus)
+
+## Known services needed
+ - Tasks Service
+ - Related Users
+ - Facets
+ - Email Gateway
+ - Purchase service
+ - Inventory Management
+ - Supply gateway
+ - Risk model
+ - Webhook Sink
+ - Config server
+ - DASH
+ - Admin
