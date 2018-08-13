@@ -110,6 +110,7 @@
  - Email Gateway
  - Purchase service
  - Credit/Promo service
+ - Partner Integration Service
  - Inventory Management
  - Supply gateway
  - Risk model
