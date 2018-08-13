@@ -27,6 +27,7 @@
  - Jenkins
  - Kubernetes
  - [Swagger Tools](https://swagger.io/tools/open-source/)
+ - [Artillery](https://artillery.io/)
 
 ## Concepts
 ### CQRS
@@ -91,6 +92,9 @@
 ### Runbooks
  - It's very likely that a third-party will be in charge of monitoring our system when we move to AWS (like xGlobe had their on-call team).
  - It's very important that we have a runbook associated with each service so that they will be able to remedy common issues (should such arise) without our intervention.
+### Load Testing
+ - We _must_ load test all forward facing endpoints.
+ - We can use Artillery to do this
 ## Basic app structure
 ![](https://i.imgur.com/8P0DXeO.png)
 
