@@ -109,6 +109,7 @@
  - Facets
  - Email Gateway
  - Purchase service
+ - Credit/Promo service
  - Inventory Management
  - Supply gateway
  - Risk model
