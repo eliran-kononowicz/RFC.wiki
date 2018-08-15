@@ -103,6 +103,8 @@
  - [servicebus](https://github.com/mateodelnorte/servicebus)
 
 ## Known services needed
+ - Marketplace
+ - Shop
  - Sign in (User management/SSO)
  - Tasks Service
  - Related Users
