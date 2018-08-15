@@ -117,6 +117,7 @@
  - Supply gateway
  - Risk model
  - Webhook Sink
+ - feature flag service (control groups service)
  - Config server
  - DASH
  - Admin
