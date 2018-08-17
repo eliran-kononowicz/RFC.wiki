@@ -95,6 +95,8 @@
 ### Load Testing
  - We _must_ load test all forward facing endpoints.
  - We can use Artillery to do this
+### App based integration
+ - Apps should send a header with an app id to set a scope in the services
 ## Basic app structure
 ![](https://i.imgur.com/8P0DXeO.png)
 
