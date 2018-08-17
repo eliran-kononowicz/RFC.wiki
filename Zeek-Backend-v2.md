@@ -105,8 +105,8 @@
  - [servicebus](https://github.com/mateodelnorte/servicebus)
 
 ## Known services needed
- - Marketplace
- - Shop
+ - Marketplace web app
+ - Shop web app
  - Sign in (User management/SSO)
  - Tasks Service
  - Related Users
