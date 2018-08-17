@@ -97,6 +97,8 @@
  - We can use Artillery to do this
 ### App based integration
  - Apps should send a header with an app id to set a scope in the services
+### Backwards compatibility
+ - We will need to make a force upgrade in our mobile clients to support this change
 ## Basic app structure
 ![](https://i.imgur.com/8P0DXeO.png)
 
